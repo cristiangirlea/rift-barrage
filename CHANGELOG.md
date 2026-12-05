@@ -7,6 +7,12 @@ All notable changes to this project are documented in this file. The format foll
 
 Changes merged since v0.4.0-preview, before this file was kept, are in [the comparison](https://github.com/cristiangirlea/rift-barrage/compare/v0.4.0-preview...main).
 
+### Changed
+
+- The privacy page describes the optional rewarded ads in the Google Play version: what Google
+  collects, when the ad SDK starts, ad partners, your consent and advertising ID choices, and how
+  to send a privacy request. The FAQ mentions the optional ads and the data Google collects.
+
 ## [0.4.0-preview] - 2026-11-20
 
 Released as [Rift Barrage preview 0.4.0](https://github.com/cristiangirlea/rift-barrage/releases/tag/v0.4.0-preview).
