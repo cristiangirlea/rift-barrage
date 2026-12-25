@@ -70,7 +70,7 @@ Earlier preview saves are archived locally and converted to the research system.
 
 ## Privacy
 
-The current preview has no account, ads, purchases, analytics or crash reporting, and progress is saved only on your device. Later versions will add online play, optional rewarded ads and purchases; the privacy page will describe any change before it ships. See [site/privacy](site/privacy/index.html) or [riftbarrage.cristiangirlea.ro/privacy](https://riftbarrage.cristiangirlea.ro/privacy/).
+The current preview has no account, ads, purchases, analytics or crash reporting, and progress is saved only on your device. The Google Play version has optional rewarded ads and, from its first version with a shop, optional purchases. Later versions will add online play; the privacy page will describe any change before it ships. See [site/privacy](site/privacy/index.html) or [riftbarrage.cristiangirlea.ro/privacy](https://riftbarrage.cristiangirlea.ro/privacy/).
 
 ## About this repository
 
