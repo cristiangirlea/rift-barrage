@@ -6,20 +6,20 @@ A landscape space shooter: dodge, auto-fire and make every wave count. Leave Ear
 
 ![Rift Barrage: detailed fleet above Earth](site/screenshots/v3-combat.png)
 
-## Download (preview 0.4.0)
+## Download
 
-| Platform | File | Requirements |
+| Platform | Get it | Requirements |
 | --- | --- | --- |
-| Android | [RiftBarrage-android.apk](https://github.com/cristiangirlea/rift-barrage/releases/latest/download/RiftBarrage-android.apk) | Android 7.1 or newer, 64-bit ARM |
-| Windows | [RiftBarrage-windows-x64.zip](https://github.com/cristiangirlea/rift-barrage/releases/latest/download/RiftBarrage-windows-x64.zip) | Windows 10/11, 64-bit |
+| Android | [Rift Barrage on Google Play](https://play.google.com/store/apps/details?id=com.girlea.riftbarrage.prototype) | Android 7.1 or newer, 64-bit ARM |
+| Windows | Preview 0.4.0: [RiftBarrage-windows-x64.zip](https://github.com/cristiangirlea/rift-barrage/releases/latest/download/RiftBarrage-windows-x64.zip) | Windows 10/11, 64-bit |
 | Linux | not yet available | |
 
-Every release lists SHA-256 checksums in `SHA256SUMS.txt`.
+The older Android preview 0.4.0 is still available as [RiftBarrage-android.apk](https://github.com/cristiangirlea/rift-barrage/releases/latest/download/RiftBarrage-android.apk) for devices without Google Play. Every release lists SHA-256 checksums in `SHA256SUMS.txt`.
 
-- **Android:** open the APK and allow installing from your browser when asked.
+- **Android preview:** open the APK and allow installing from your browser when asked.
 - **Windows:** unzip and run `RiftBarrage.exe`. SmartScreen may warn about an unrecognized app (choose *More info → Run anyway*).
 
-This is an early preview. Balance will change, and later previews may not keep your progress.
+The preview builds are early versions. Balance will change, and later previews may not keep your progress.
 
 ## New in 0.4.0
 
@@ -70,7 +70,7 @@ Earlier preview saves are archived locally and converted to the research system.
 
 ## Privacy
 
-The current preview has no account, ads, purchases, analytics or crash reporting, and progress is saved only on your device. Later versions will add online play, optional rewarded ads and purchases; the privacy page will describe any change before it ships. See [site/privacy](site/privacy/index.html) or [riftbarrage.cristiangirlea.ro/privacy](https://riftbarrage.cristiangirlea.ro/privacy/).
+The current preview has no account, ads, purchases, analytics or crash reporting, and progress is saved only on your device. The Google Play version has optional rewarded ads and, from its first version with a shop, optional purchases. Later versions will add online play; the privacy page will describe any change before it ships. See [site/privacy](site/privacy/index.html) or [riftbarrage.cristiangirlea.ro/privacy](https://riftbarrage.cristiangirlea.ro/privacy/).
 
 ## About this repository
 
