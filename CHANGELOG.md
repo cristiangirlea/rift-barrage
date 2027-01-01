@@ -9,6 +9,8 @@ Changes merged since v0.4.0-preview, before this file was kept, are in [the comp
 
 ### Changed
 
+- The website and the README lead Android players to Google Play. The older 0.4.0 APK stays on the
+  releases page for devices without Google Play.
 - The privacy page describes the optional rewarded ads in the Google Play version: what Google
   collects, when the ad SDK starts, ad partners, your consent and advertising ID choices, and how
   to send a privacy request. The FAQ mentions the optional ads and the data Google collects.
