@@ -13,17 +13,19 @@
   <main class="doc">
     <p class="kicker"><a href="../">← Rift Barrage</a></p>
     <h1>Privacy</h1>
-    <p>Applies to Rift Barrage for Android and Windows: the builds on Google Play (from version 0.4.1) and the preview builds (versions 0.1 to 0.4) downloaded from this site or its GitHub releases. Last updated 5 December 2026.</p>
+    <p>Applies to Rift Barrage for Android and Windows: the builds on Google Play (from version 0.4.1) and the preview builds (versions 0.1 to 0.4) downloaded from this site or its GitHub releases. Last updated 25 December 2026.</p>
 
     <h2>Summary</h2>
-    <p>The game has no game account, sign-in, in-app purchases, or developer-configured analytics or crash reporting. Your progress and settings stay on your device. The Google Play version, from the first version with ads, offers optional rewarded ads from Google AdMob, and Google collects the data described below. The game itself keeps no data on a server. The preview builds from this site have no ads.</p>
+    <p>The game has no game account, sign-in, or developer-configured analytics or crash reporting. Your progress and settings stay on your device. The Google Play version, from the first version with ads, offers optional rewarded ads from Google AdMob, and Google collects the data described below. From the first version with a shop, it also sells a few optional items through Google Play, which handles the payment and gives us a record of each order. The game itself keeps no data on a server. The preview builds from this site have no ads and no shop.</p>
 
     <h2>What stays on your device</h2>
     <p>Your progress and settings are saved in a file on your own device so you can continue later. This includes the rewards you earn from ads and how many ad rewards you have used today. Uninstalling the game (Android) or deleting its data folder (Windows) removes it. Settings → Reset profile starts over and keeps the previous file on the device in case you change your mind.</p>
+    <p>In the Google Play version with a shop, a second file lists the items you have bought, so that they also work offline. Reset profile keeps it, and uninstalling the game removes it. Your purchases stay with your Google Play account, so the list comes back when you install the game again.</p>
+    <p>If backup is turned on in your Android settings, Android may include these files in the backup of your own Google account. We have no access to that backup.</p>
     <p>Version 0.3 converts earlier progression into the research system and retains an archive of the original save on the device.</p>
 
     <h2>Rewarded ads (Google Play version)</h2>
-    <p>You can choose to watch an ad for a revive, an extra supply box or a reactor bonus. Watching is always optional, and no ad is needed to finish a chapter. Rewards are game items for offline play only; they cannot be bought, traded or shown to other players.</p>
+    <p>You can choose to watch an ad for a revive, an extra supply box or a reactor bonus. Watching is always optional, and no ad is needed to finish a chapter. Rewards are game items for offline play only; they cannot be traded or shown to other players.</p>
     <p>The ads come from Google AdMob through the Google Mobile Ads SDK; the game uses no other ad network. When you open the game, it asks Google whether your consent choice needs updating. If you have already made a choice that allows ads, the game may start the SDK with it straight away, before that check finishes. Where ads are allowed, the game starts the SDK and loads an ad in the background, so the SDK runs even if you never watch an ad. The data below is collected by Google and may be shared with the ad technology partners Google works with for AdMob (<a href="https://support.google.com/admob/answer/9012903">Google's list of commonly used ad technology providers</a>; where a consent form is shown, it names them too), according to <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google's disclosure for the SDK</a>:</p>
     <ul>
       <li>your device's IP address, which may be used to estimate its general location;</li>
@@ -33,6 +35,16 @@
     </ul>
     <p>Google uses this data to show and measure ads, for analytics and to prevent fraud. It is encrypted in transit. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a> and <a href="https://policies.google.com/privacy">Google's privacy policy</a>. We receive only aggregated reports from AdMob, not data about you. Google keeps the data it collects under its own retention rules; its page on how it uses information from apps explains your choices, and you can adjust ad personalisation at <a href="https://myadcenter.google.com/">myadcenter.google.com</a>.</p>
     <p>The game limits ads to content suitable for teens and is not directed at children under 13.</p>
+    <p>The Supporter pack, sold in the shop, gives the same rewards without the ads. Once the game knows that you own it, the game does not start the ad SDK or load ads the next time you open it.</p>
+
+    <h2>Purchases (Google Play version with a shop)</h2>
+    <p>The shop sells a few optional items, each bought once. There are no subscriptions, and nothing in the shop is needed to finish a chapter.</p>
+    <ul>
+      <li>Google Play handles the payment under <a href="https://play.google.com/about/play-terms/">its own terms</a> and <a href="https://policies.google.com/privacy">Google's privacy policy</a>. The game never sees your card or other payment details.</li>
+      <li>The game asks Google Play which of its items your account has bought, keeps that list on your device, and tells Google Play when an item has been delivered. It does not send the list to us or to anyone else.</li>
+      <li>Google gives us a record of each order: the order number, the item, the date, the price and tax, the device model, and the buyer's country and, for some orders, region, city or postcode. We use these records for accounting, refunds and support, and keep them for as long as tax law requires. The game does not link them to your progress.</li>
+    </ul>
+    <p>To ask for a refund, use Google Play or write to the developer email shown on the game's Google Play page.</p>
 
     <h2>Your choices</h2>
     <ul>
@@ -42,11 +54,11 @@
     </ul>
 
     <h2>Android permissions</h2>
-    <p>The Android package includes internet permission, which the Unity engine adds. The Google Play version with ads also includes the advertising ID permission and Android's ad services permissions, which the Google Mobile Ads SDK adds. From version 0.4.1 the game turns off Unity's hardware statistics and engine diagnostics, and the game's own code sends no data. Earlier previews had both Unity features switched on; Unity describes the device and network data they process in its <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">game player privacy policy</a>.</p>
+    <p>The Android package includes internet permission, which the Unity engine adds. The Google Play version with ads also includes the advertising ID permission and Android's ad services permissions, which the Google Mobile Ads SDK adds. The version with a shop includes Google Play's billing permission. From version 0.4.1 the game turns off Unity's hardware statistics and engine diagnostics, and apart from the purchase requests to Google Play described above, the game's own code sends no data. Earlier previews had both Unity features switched on; Unity describes the device and network data they process in its <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">game player privacy policy</a>.</p>
     <p>Google Play delivers the game, its asset packs and its download data under Google's own privacy policy.</p>
 
     <h2>Future versions</h2>
-    <p>If a later version adds accounts, online features or purchases, this page will be updated before that version is offered, and it will explain what is collected and why.</p>
+    <p>If a later version adds accounts or online features, or sells items in another way, this page will be updated before that version is offered, and it will explain what is collected and why.</p>
 
     <h2>Contact</h2>
     <p>Privacy questions or requests: write to the developer email shown on the game's Google Play page. Other questions: open an issue at <a href="https://github.com/cristiangirlea/rift-barrage/issues">github.com/cristiangirlea/rift-barrage</a> (issues are public).</p>
